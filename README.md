@@ -32,36 +32,6 @@ A responsive, multi-page React web application built for an overseas education c
 
 ---
 
-## Project Structure
-
-echooverseas/
-├── public/                     # Static public assets
-├── src/
-│   ├── assets/                 # Visual media (hero.png, contact.jpg, Echoo-overseas-photos/)
-│   ├── components/             # Reusable UI sections
-│   │   ├── Footer/             # Site footer with quick links & study abroad navigation
-│   │   ├── Header/             # Responsive navigation bar
-│   │   └── Home/               # Home page modular sections
-│   ├── pages/                  # Route-level page components & dedicated stylesheets
-│   │   ├── About.jsx / .css
-│   │   ├── Contact.jsx / .css
-│   │   ├── CountryDetail.jsx / .css
-│   │   ├── Gallery.jsx / .css
-│   │   ├── Home.jsx
-│   │   ├── ServicesPage.jsx / .css
-│   │   └── StudyIn.jsx
-│   ├── App.jsx                 # Route definitions & layout wrapper
-│   ├── App.css                 # Application-level styles
-│   ├── index.css               # Global CSS variables & resets
-│   └── main.jsx                # React DOM entry point
-├── eslint.config.js            # ESLint configuration
-├── index.html                  # HTML entry template
-├── package.json                # Dependencies & build scripts
-├── vercel.json                 # Vercel SPA rewrite configuration
-└── vite.config.js              # Vite bundler configuration
-
-
-
 Local Setup & Installation
 Clone the repository:
 
